@@ -1,0 +1,19 @@
+[project]
+name = "vqa"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "evaluate>=0.4.4",
+    "huggingface-hub[cli]>=0.33.2",
+    "ipykernel>=6.29.5",
+    "jupyter>=1.1.1",
+    "peft>=0.16.0",
+    "scikit-learn>=1.7.0",
+    "torch>=2.7.0",
+    "tqdm>=4.67.1",
+    "transformers==4.51.3",
+    "unsloth>=2025.6.8",
+    "wandb>=0.20.1",
+]

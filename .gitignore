@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+data/
+*.zip
+
+unsloth_compiled_cache/
+notebooks/best_model/
+notebooks/outputs/
+notebooks/wandb/
+models/
